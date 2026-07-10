@@ -31,7 +31,7 @@ How to Run
 
 1. Clone this repository:
 
-git clone https://github.com/your-username/Expense-Tracker.git
+git clone https://github.com/Samuel-diro/Expense-Tracker.git
 
 2. Navigate to the project folder:
 
